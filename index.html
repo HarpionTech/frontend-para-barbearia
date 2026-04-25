@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Corte - Barbearia Premium</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="pl-scissors">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#C41830" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+                <line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/>
+                <line x1="8.12" y1="8.12" x2="12" y2="12"/>
+            </svg>
+        </div>
+        <div class="pl-name">DOM <span>CORTE</span></div>
+        <div class="pl-bar"><div class="pl-bar-fill"></div></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">DOM <span>CORTE</span></div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicos">Servicos</a></li>
+            <li><a href="#precos">Preços</a></li>
+            <li><a href="#equipe">Equipe</a></li>
+        </ul>
+        <a href="#agendar" class="nav-cta">Agendar</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg-lines">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <div class="scissors-decor" aria-hidden="true">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6-6 6'/%3E%3Cpath d='M6 3v12'/%3E%3Cpath d='M18 9l-6 6 6 6'/%3E%3Cpath d='M18 3v12'/%3E%3C/svg%3E" alt="">
+        </div>
+        <div class="hero-content">
+            <div class="hero-line"></div>
+            <div class="hero-tag">Barbearia Premium</div>
+            <h1>ESTILO<br><span>& ATITUDE</span></h1>
+            <p>Mais que um corte, uma experiência. Tradição e modernidade em cada detalhe, onde cada homem encontra seu estilo.</p>
+            <div class="hero-actions">
+                <a href="#agendar" class="btn-gold">Agendar Horario</a>
+                <a href="#servicos" class="btn-ghost">Nossos Servicos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="servicos">
+        <div class="section-header center reveal">
+            <div class="section-number">01</div>
+            <h2>NOSSOS <span>SERVICOS</span></h2>
+            <div class="gold-line"></div>
+            <p>Precisao, estilo e atencao a cada detalhe.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <span class="service-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Ccircle cx='6' cy='6' r='3'/%3E%3Ccircle cx='6' cy='18' r='3'/%3E%3Cpath d='M20 4L8.12 15.88'/%3E%3Cpath d='M14.47 14.48L20 20'/%3E%3Cpath d='M8.12 8.12L12 12'/%3E%3C/svg%3E" alt="Tesoura"></span>
+                <h3>Corte Classico</h3>
+                <p>Corte tradicional com navalha, finalizado com toalha quente.</p>
+                <span class="service-price">R$ 45</span>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Cpath d='M4 4l16 16'/%3E%3Cpath d='M12 4v16'/%3E%3Cpath d='M8 8l4 4'/%3E%3Cpath d='M16 16l-4-4'/%3E%3C/svg%3E" alt="Navalha"></span>
+                <h3>Barba Completa</h3>
+                <p>Modelagem com navalha, toalha quente e oleo premium.</p>
+                <span class="service-price">R$ 35</span>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3Cpath d='M12 4v16'/%3E%3Cpath d='M8 8l4 8 4-8'/%3E%3Cpath d='M6 12h12'/%3E%3C/svg%3E" alt="Barbearia"></span>
+                <h3>Combo Premium</h3>
+                <p>Corte + barba + tratamento capilar completo.</p>
+                <span class="service-price">R$ 75</span>
+            </div>
+            <div class="service-card reveal">
+                <span class="service-icon"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Cpath d='M12 2L15 8l6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z'/%3E%3Cpath d='M2 22l5-10 5 5L2 22z'/%3E%3Cpath d='M22 22l-5-10-5 5 10 5z'/%3E%3C/svg%3E" alt="Coroa"></span>
+                <h3>Degradê</h3>
+                <p>Degrade perfeito com maquina e navalha, acabamento impecavel.</p>
+                <span class="service-price">R$ 55</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery">
+        <div class="section-header center reveal">
+            <div class="section-number">02</div>
+            <h2>NOSSO <span>ESPACO</span></h2>
+            <div class="gold-line"></div>
+            <p>Um ambiente pensado para a experiencia masculina.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item reveal">
+                <img src="img/cadeira.jpg" alt="Cadeira classica de barbearia" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Cadeira Classica</h4>
+                    <p>Conforto e Tradicao</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="img/corte.jpg" alt="Corte de cabelo profissional" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Corte Perfeito</h4>
+                    <p>Precisao em cada detalhe</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="img/ferramentas.jpg" alt="Ferramentas premium de barbearia" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Ferramentas Premium</h4>
+                    <p>So o Melhor</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="img/ambiente.jpg" alt="Ambiente da barbearia" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Nosso Espaco</h4>
+                    <p>Ambiente Exclusivo</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal">
+                <img src="img/navalha.jpg" alt="Barba modelada com navalha" loading="lazy">
+                <div class="gallery-overlay">
+                    <h4>Barba Impecavel</h4>
+                    <p>Arte na Navalha</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="precos">
+        <div class="section-header center reveal">
+            <div class="section-number">03</div>
+            <h2>TABELA DE <span>PREÇOS</span></h2>
+            <div class="gold-line"></div>
+        </div>
+        <div class="pricing-list">
+            <div class="pricing-item reveal">
+                <div class="pricing-left">
+                    <span class="pricing-emoji"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Ccircle cx='6' cy='6' r='3'/%3E%3Ccircle cx='6' cy='18' r='3'/%3E%3Cpath d='M20 4L8.12 15.88'/%3E%3Cpath d='M14.47 14.48L20 20'/%3E%3C/svg%3E" alt=""></span>
+                    <div>
+                        <div class="pricing-name">Corte Social</div>
+                        <div class="pricing-desc">Corte classico com tesoura</div>
+                    </div>
+                </div>
+                <div class="pricing-dots"></div>
+                <div class="pricing-value">R$ 40</div>
+            </div>
+            <div class="pricing-item reveal">
+                <div class="pricing-left">
+                    <span class="pricing-emoji"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Crect x='2' y='4' width='20' height='16' rx='2'/%3E%3Cpath d='M12 4v16'/%3E%3Cpath d='M8 8l4 8 4-8'/%3E%3C/svg%3E" alt=""></span>
+                    <div>
+                        <div class="pricing-name">Corte Degradê</div>
+                        <div class="pricing-desc">Degrade com maquina e navalha</div>
+                    </div>
+                </div>
+                <div class="pricing-dots"></div>
+                <div class="pricing-value">R$ 55</div>
+            </div>
+            <div class="pricing-item reveal">
+                <div class="pricing-left">
+                    <span class="pricing-emoji"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Cpath d='M4 4l16 16'/%3E%3Cpath d='M12 4v16'/%3E%3C/svg%3E" alt=""></span>
+                    <div>
+                        <div class="pricing-name">Barba</div>
+                        <div class="pricing-desc">Modelagem completa com toalha quente</div>
+                    </div>
+                </div>
+                <div class="pricing-dots"></div>
+                <div class="pricing-value">R$ 35</div>
+            </div>
+            <div class="pricing-item reveal">
+                <div class="pricing-left">
+                    <span class="pricing-emoji"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Cpath d='M12 2l2 6 6 1-4 4 1 6-6-3-6 3 1-6-4-4 6-1z'/%3E%3C/svg%3E" alt=""></span>
+                    <div>
+                        <div class="pricing-name">Combo VIP</div>
+                        <div class="pricing-desc">Corte + Barba + Hidratação</div>
+                    </div>
+                </div>
+                <div class="pricing-dots"></div>
+                <div class="pricing-value">R$ 90</div>
+            </div>
+            <div class="pricing-item reveal">
+                <div class="pricing-left">
+                    <span class="pricing-emoji"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Cpath d='M8 2h8l2 4-6 12-6-12z'/%3E%3Cpath d='M8 6h8'/%3E%3C/svg%3E" alt=""></span>
+                    <div>
+                        <div class="pricing-name">Tratamento Capilar</div>
+                        <div class="pricing-desc">Hidratacao e fortalecimento</div>
+                    </div>
+                </div>
+                <div class="pricing-dots"></div>
+                <div class="pricing-value">R$ 60</div>
+            </div>
+            <div class="pricing-item reveal">
+                <div class="pricing-left">
+                    <span class="pricing-emoji"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C41830' stroke-width='2'%3E%3Cpath d='M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5z'/%3E%3Cpath d='M12 15l1.5 4.5L18 21l-4.5-1.5L12 15'/%3E%3Cpath d='M6 21l4.5-1.5L12 15'/%3E%3Cpath d='M18 21l-4.5-1.5L12 15'/%3E%3C/svg%3E" alt=""></span>
+                    <div>
+                        <div class="pricing-name">Platinado</div>
+                        <div class="pricing-desc">Descoloracao completa</div>
+                    </div>
+                </div>
+                <div class="pricing-dots"></div>
+                <div class="pricing-value">R$ 120</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team" id="equipe">
+        <div class="section-header center reveal">
+            <div class="section-number">04</div>
+            <h2>NOSSA <span>EQUIPE</span></h2>
+            <div class="gold-line"></div>
+            <p>Profissionais experientes e apaixonados pelo que fazem.</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card reveal">
+                <div class="team-avatar"><img src="img/team1.jpg" alt="Carlos Silva"></div>
+                <h3>Carlos Silva</h3>
+                <div class="role">Master Barber</div>
+                <p>15 anos de experiencia. Especialista em cortes classicos e barba com navalha.</p>
+            </div>
+            <div class="team-card reveal">
+                <div class="team-avatar"><img src="img/team2.jpg" alt="Rafael Mendes"></div>
+                <h3>Rafael Mendes</h3>
+                <div class="role">Senior Barber</div>
+                <p>Mestre em degrade e cortes modernos. Referencia em tendencias masculinas.</p>
+            </div>
+            <div class="team-card reveal">
+                <div class="team-avatar"><img src="img/team3.jpg" alt="Lucas Ferreira"></div>
+                <h3>Lucas Ferreira</h3>
+                <div class="role">Barber & Stylist</div>
+                <p>Especialista em coloracao e tratamentos capilares masculinos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking" id="agendar">
+        <div class="booking-wrapper">
+            <div class="booking-info reveal-left">
+                <h3>AGENDE SEU<br><span>HORARIO</span></h3>
+                <p>Reserve seu horario e garanta a melhor experiencia em cuidados masculinos. Atendimento personalizado e ambiente exclusivo.</p>
+                <div class="booking-hours">
+                    <div class="hour-item">
+                        <strong>Segunda a Sexta</strong>
+                        <span>9h as 20h</span>
+                    </div>
+                    <div class="hour-item">
+                        <strong>Sabado</strong>
+                        <span>8h as 18h</span>
+                    </div>
+                    <div class="hour-item">
+                        <strong>Domingo</strong>
+                        <span>Fechado</span>
+                    </div>
+                    <div class="hour-item">
+                        <strong>Telefone</strong>
+                        <span>(11) 98765-4321</span>
+                    </div>
+                </div>
+            </div>
+            <div class="booking-form reveal">
+                <h4>RESERVAR AGORA</h4>
+                <form>
+                    <div class="form-group">
+                        <label>Nome</label>
+                        <input type="text" placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label>Telefone</label>
+                        <input type="tel" placeholder="(11) 99999-9999">
+                    </div>
+                    <div class="form-group">
+                        <label>Servico</label>
+                        <select>
+                            <option>Selecione o servico</option>
+                            <option>Corte Classico</option>
+                            <option>Barba Completa</option>
+                            <option>Combo Premium</option>
+                            <option>Degrade</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Data</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>Horario</label>
+                        <select>
+                            <option>Selecione o horario</option>
+                            <option>09:00</option>
+                            <option>10:00</option>
+                            <option>11:00</option>
+                            <option>14:00</option>
+                            <option>15:00</option>
+                            <option>16:00</option>
+                            <option>17:00</option>
+                            <option>18:00</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-gold">Confirmar Agendamento</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">DOM <span>CORTE</span></div>
+            <div class="footer-center">
+                <p>&copy; 2024 Dom Corte Barbearia. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-link" aria-label="Instagram"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2'%3E%3Crect x='2' y='2' width='20' height='20' rx='5'/%3E%3Cpath d='M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z'/%3E%3Cpath d='M17.5 6.5h.01'/%3E%3C/svg%3E" alt=""></a>
+                <a href="#" class="social-link" aria-label="Facebook"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z'/%3E%3C/svg%3E" alt=""></a>
+                <a href="#" class="social-link" aria-label="YouTube"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2'%3E%3Cpath d='M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 11.75a29 29 0 00.46 5.33A2.78 2.78 0 003.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2 29 29 0 00.46-5.25 29 29 0 00-.46-5.33z'/%3E%3Cpolygon points='9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02' fill='%23fff'/%3E%3C/svg%3E" alt=""></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+    (function () {
+        'use strict';
+
+        /* 1. PRELOADER */
+        window.addEventListener('load', function () {
+            var pl = document.getElementById('preloader');
+            setTimeout(function () {
+                pl.classList.add('hidden');
+                setTimeout(function () { pl && pl.remove(); }, 700);
+            }, 1700);
+        });
+
+        /* 4. NAVBAR SCROLL */
+        var nav = document.querySelector('nav');
+        function updateNav() {
+            if (nav) nav.classList.toggle('scrolled', window.scrollY > 60);
+        }
+
+        window.addEventListener('scroll', function () {
+            updateProgress();
+            updateNav();
+        }, { passive: true });
+
+        /* 5. STAGGERED REVEAL — IntersectionObserver */
+        var revEls = document.querySelectorAll('.reveal, .reveal-left');
+        var revObs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    var delay = parseFloat(entry.target.dataset.delay || 0);
+                    setTimeout(function () { entry.target.classList.add('active'); }, delay);
+                    revObs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+        /* stagger siblings in same section */
+        var groups = {};
+        revEls.forEach(function (el) {
+            var key = el.closest('section') ? el.closest('section').id || 'x' : 'x';
+            groups[key] = groups[key] || [];
+            groups[key].push(el);
+        });
+        Object.values(groups).forEach(function (group) {
+            group.forEach(function (el, i) { el.dataset.delay = i * 90; });
+        });
+        revEls.forEach(function (el) { revObs.observe(el); });
+
+        /* 6. GALLERY GRAYSCALE → COLOR on hover */
+        document.querySelectorAll('.gallery-item').forEach(function (item) {
+            item.addEventListener('mouseenter', function () {
+                var img = item.querySelector('img');
+                if (img) img.style.filter = 'grayscale(0%) brightness(1.05)';
+            });
+            item.addEventListener('mouseleave', function () {
+                var img = item.querySelector('img');
+                if (img) img.style.filter = '';
+            });
+        });
+
+        /* 7. PRICING — stagger reveal */
+        var pricingItems = document.querySelectorAll('.pricing-item');
+        var pricingObs = new IntersectionObserver(function (entries) {
+            if (entries[0].isIntersecting) {
+                pricingItems.forEach(function (el, i) {
+                    setTimeout(function () { el.style.opacity = '1'; el.style.transform = 'translateX(0)'; }, i * 120);
+                });
+                pricingObs.disconnect();
+            }
+        }, { threshold: 0.2 });
+        pricingItems.forEach(function (el) {
+            el.style.opacity = '0';
+            el.style.transform = 'translateX(-30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        });
+        if (pricingItems.length) pricingObs.observe(pricingItems[0].closest('section') || pricingItems[0]);
+
+        /* 8. TEAM CARD — overlay on hover */
+        document.querySelectorAll('.team-card').forEach(function (card) {
+            var avatar = card.querySelector('.team-avatar');
+            card.addEventListener('mouseenter', function () {
+                if (avatar) avatar.style.borderColor = 'var(--gold-light)';
+            });
+            card.addEventListener('mouseleave', function () {
+                if (avatar) avatar.style.borderColor = '';
+            });
+        });
+
+        /* 9. FORM SUBMIT FEEDBACK */
+        var form = document.querySelector('.booking-form form');
+        if (form) {
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                var btn = form.querySelector('button, [type=submit]');
+                if (!btn) return;
+                var orig = btn.textContent;
+                btn.textContent = 'Agendamento confirmado!';
+                btn.style.background = '#4a7c59';
+                btn.disabled = true;
+                setTimeout(function () { btn.textContent = orig; btn.style.background = ''; btn.disabled = false; form.reset(); }, 3500);
+            });
+        }
+
+        /* 10. SMOOTH SCROLL */
+        document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                var target = document.querySelector(link.getAttribute('href'));
+                if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+            });
+        });
+
+        /* 11. HERO PARALLAX */
+        var heroBg = document.querySelector('.hero');
+        window.addEventListener('scroll', function () {
+            if (heroBg) heroBg.style.backgroundPositionY = (window.scrollY * 0.35) + 'px';
+        }, { passive: true });
+
+    })();
+    </script>
+</body>
+</html>
